@@ -16,7 +16,7 @@ Run the sections from top to bottom.
 
 | File | Content | Source |
 |---|---|---|
-| `New SCFA Walter.xlsx` | Measured SCFA concentrations (column `Code` = participant code) | Zenodo record 23045748 |
+| `scfa.xlsx` | Measured serum SCFA concentrations (column `Code` = participant code, e.g. `MIC002` = `sub-MIC002`) | [Zenodo record 23045748](https://doi.org/10.5281/zenodo.23045748); place it in `picrust2/inputs/` |
 | `Colombian-metadata.xlsx` (sheets `Clinical-data`, `Meta-data`) | Participant-level clinical and sequencing metadata | Cohort investigators; clinical variables are in OpenNeuro ds004648 |
 | `participants_v3_corrected_depflag.tsv`, `taxonomy_leaf_CLR_v2.xlsx`, `diet_new_88.csv`, `confounders_88.csv` | The participant-level inputs of the main pipeline | See `../../data/README.md` |
 | Main-run folder `MAIN_conf_Age_BMI_SQ_PA_249taxa` (`run_config.json`, `taxa_selection.csv`, `split_membership.csv`, `metrics_per_split.csv`) | Split membership and consensus-selected taxa of the main run | Intermediates of the main pipeline; participant-level, not shared |
