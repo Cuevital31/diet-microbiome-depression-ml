@@ -8,7 +8,7 @@ ignored by git). If a file is missing, the code stops with a message naming it.
 | File | Content | Source |
 |---|---|---|
 | `participants.tsv` | Participant metadata, one row per participant (tab-separated) | OpenNeuro dataset ds004648 (participant-level depression and dietary metadata) |
-| `taxonomy_counts.xlsx` | Hierarchical taxonomic count table (16S rRNA, V3–V4; Mothur, SILVA v138.1) | Processed taxonomy table provided by the cohort investigators (Ana L. Miranda-Angulo) |
+| `taxonomy_counts.xlsx` | Hierarchical taxonomic count table (16S rRNA, V3–V4; Mothur, SILVA v138.1) | Processed taxonomy table provided by the cohort investigators (Ana L. Miranda-Angulo); [Zenodo record 24955009](https://zenodo.org/records/24955009) |
 | `diet_daily_totals.csv` | Daily nutrient totals from the semi-quantitative food-frequency questionnaire, one row per participant | Daily totals computed from the questionnaire answers; available from the authors on request |
 
 ## Expected layout
@@ -60,5 +60,5 @@ values must be positive.
 ## Data availability
 
 The participant-level depression and dietary metadata are available from OpenNeuro (ds004648). The processed
-taxonomy table was provided directly by the cohort investigators. Redistribution of these data is not covered by this
+taxonomy table used in this study is available at https://zenodo.org/records/24955009. Redistribution of these data is not covered by this
 repository; please contact the authors.
