@@ -53,7 +53,7 @@ All analyses were verified on Windows 11 (x86-64) with the environment in `envir
 
 The participant-level input data are **not** included (see `data/README.md`):
 - the depression and dietary metadata are available from OpenNeuro (ds004648);
-- the processed taxonomy table was provided by the cohort investigators;
+- the processed taxonomy table is available at [Zenodo record 24955009](https://zenodo.org/records/24955009);
 - the daily nutrient totals are available from the authors.
 
 Place the three input files in one folder and set `DMDEP_DATA_DIR` to it.
